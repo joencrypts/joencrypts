@@ -1,90 +1,35 @@
-<img align="right" src="https://img.shields.io/github/watchers/joencrypts/joencrypts" />
-<h1 align="center">
-	  <img src="https://i.ibb.co/PGSJ6Rn/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Header GIF">
-</h1>
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hey+There!;+This+is+Shanjo+Benadict;+Welcome+to+joencrypts;" />
-</h1>
+![Shanjo J Benadict · Software Engineering, Cybersecurity and AI/ML](./header.svg)
 
-<h3 align="center">I'm a Passionate Developer</h3>
+I’m a software engineer in **Chennai, India**, working on **cybersecurity and applied machine learning**. I build AI tools that give people control over what leaves their devices.
 
-<br/>
+[Email me](mailto:shanjocjb@gmail.com) · [Browse my merged pull requests](https://github.com/search?q=author%3Ajoencrypts+is%3Apr+is%3Amerged+-user%3Ajoencrypts&type=pullrequests)
 
-<div align="center">
- 
- 🔭 I’m currently working on **Personal Projects**
- 
- 🌱 I’m currently learning **Cyber Security, Bug Hunting and Defence**
+## [Stark Vision](https://github.com/joencrypts/stark-vision) · AI for smart glasses
 
-💬 Ask me about **Linux, Python Automation, Pen-testing**
+I designed Stark Vision so you can read a sign or translate a menu without streaming video to an AI provider. The preview stays on your phone. You choose which frame from your glasses to send and which model receives it.
 
-⚡ Fun fact **Sakalaka BOOM BOOM! before and after every project**
+The iOS and Android apps let you bring your own API key and protect it with iOS Keychain or Android Keystore. You can also try the web app with a photo from your glasses.
 
- </div>
- 
-<div align="center"> 
-  <a href="mailto:shanjocjb@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-</div>
+[Web app](https://joencrypts.github.io/stark-vision/) · [Architecture](https://github.com/joencrypts/stark-vision/blob/main/ARCHITECTURE.md) · [Preview builds](https://github.com/joencrypts/stark-vision/releases/tag/v0.1.0-glasses-preview.1)
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/192158954-f88b5814-d510-4564-b285-dff7d6400dad.png" alt="HTML" title="HTML"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/183898674-75a4a1b1-f960-4ea9-abcb-637170a00a75.png" alt="CSS" title="CSS"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/189716855-2c69ca7a-5149-4647-936d-780610911353.png" alt="Firebase" title="Firebase"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/189715289-df3ee512-6eca-463f-a0f4-c10d94a06b2f.png" alt="Figma" title="Figma"/></code>
-	<code><img width="55" src="https://github-production-user-asset-6210df.s3.amazonaws.com/136815194/253220886-02494c7c-de6a-43a6-9293-6369696842ed.png" alt="Canva" title="Canva"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/117447155-6a868a00-af3d-11eb-9cfe-245df15c9f3f.png" alt="JavaScript" title="JavaScript"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/183890598-19a0ac2d-e88a-4005-a8df-1ee36782fde1.png" alt="TypeScript" title="TypeScript"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/121401671-49102800-c959-11eb-9f6f-74d49a5e1774.png" alt="npm" title="npm"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/183568594-85e280a7-0d7e-4d1a-9028-c8c2209e073c.png" alt="Node.js" title="Node.js"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/117201156-9a724800-adec-11eb-9a9d-3cd0f67da4bc.png" alt="Java" title="Java"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/192106070-46255bcf-65e6-4c6b-a296-bf8d0d8fb2a7.png" alt="C" title="C"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/192106073-90fffafe-3562-4ff9-a37e-c77a2da0ff58.png" alt="C++" title="C++"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/183423507-c056a6f9-1ba8-4312-a350-19bcbc5a8697.png" alt="Python" title="Python"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/183570228-6a040b9f-3ddf-47a2-a201-743121dac664.png" alt="php" title="php"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/183896128-ec99105a-ec1a-4d85-b08b-1aa1620b2046.png" alt="MySQL" title="MySQL"/></code>
-	<code><img width="55" src="https://user-images.githubusercontent.com/25181517/223639822-2a01e63a-a7f9-4a39-8930-61431541bc06.png" alt="TensorFlow" title="TensorFlow"/></code>
-	<code><img width="55" src="https://github.com/marwin1991/profile-technology-icons/assets/76662862/2481dc48-be6b-4ebb-9e8c-3b957efe69fa" alt="Linux" title="Linux"/></code>
-	<code><img width="55" src="https://github.com/marwin1991/profile-technology-icons/assets/136815194/a57a85ba-e2dd-4036-85b6-7e1532391627" alt="Arduino" title="Arduino"/></code>
-</div>
+<sub>Development preview. Testing on physical Ray-Ban Meta glasses is still pending.</sub>
 
-<br/>
-<hr/>
+## Merged contributions
 
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/joencrypts/joencrypts/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
-</div>
+| Repository | What changed |
+| :--- | :--- |
+| **[Stylus](https://github.com/openstyles/stylus/pull/2323)**<br><sub>★ 7,104</sub> | Added a JSON editor for CodeMirror settings. Users can disable overrides without losing their preferences. |
+| **[Faraday](https://github.com/lostisland/faraday/pull/1838)**<br><sub>★ 5,956</sub> | Documented how two Ruby HTTP clients can run requests in parallel with separate timeouts. Verified it against two local servers. |
+| **[WPGraphQL](https://github.com/wp-graphql/wp-graphql/pull/4902)**<br><sub>★ 3,800</sub> | Wrote contract tests for two settings filters. The tests caught all six deliberate changes to filter behavior. |
+| **[OpenTV](https://github.com/nexu-io/opentv/pull/1294)**<br><sub>★ 3,018</sub> | Reduced accidental clip overwrites from **32 to 0** across 48 simulated download failures. |
+| **[exchange-core](https://github.com/exchange-core/exchange-core/pull/295)**<br><sub>★ 2,706</sub> | Added a Java lookup by symbol and order ID so a report can distinguish orders with the same ID in different markets. |
+| **[ttt](https://github.com/eugenioenko/ttt/pull/2325)**<br><sub>★ 1,515</sub> | Added a sidebar style picker to the terminal editor’s appearance menu and command palette. |
+| **[co-op](https://github.com/LeoBernazzoli/co-op/pull/768)**<br><sub>★ 1,035</sub> | Added a Node.js version check and made the demo clean up temporary files and processes when startup fails. |
 
-<hr/>
+<sub>Repository stars as of January 2027. Each link opens the merged PR and its test notes.</sub>
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 src="https://streak-stats.vercel.app?user=joencrypts&theme=react&border_radius=10" alt="streak stats"/>
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joencrypts&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
+## Security and machine learning
 
-<br/><br/>
+**[Vehicle network simulation](https://github.com/joencrypts/VANET-Secure-Routing-Simulation)** · I built a Python simulation to study how vehicles verify incoming messages and detect changes in transit.
 
-<hr/>
-
-<br/>
-
-<div align="center">
-<a href='https://buymeacoffee.com/joencrypts' target='_blank'><img height='64' style='border:0px;height:64px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at BUYMEACOFFEE.com' /></a>
-</div>
-<h1>
-<div align="center"><a href="https://git.io/typing-svg"><img src="http://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&random=false&width=435&lines=Hope+You+had+a+Great+Time%2C+;So+what's+the+deal%3F;Let's+Hustle+Together!" alt="Typing SVG" /></a>
-</div>
-	</h1>
-<br/>
+**[Sleep and stress analysis](https://github.com/joencrypts/Sleep-Analysis-ML)** · I used Jupyter to explore sleep and lifestyle data, then connected a linear regression model to a Streamlit app that estimates stress levels.
